@@ -1,0 +1,23 @@
+{
+  "warden_contact": {
+    "phone": "+91-98765-43210",
+    "email": "warden@hostel.example.edu"
+  },
+  "visiting_hours": "Saturday and Sunday: 10:00 - 17:00 (visitors must register at the gate)",
+  "gate_timing": {
+    "open": "06:00",
+    "close": "22:00"
+  },
+  "laundry": {
+    "days": ["Tuesday", "Thursday", "Saturday"],
+    "timings": "07:00 - 11:00"
+  },
+  "rules": [
+    "No loud music after 22:00.",
+    "Maintain cleanliness of rooms and common areas.",
+    "Visitors are not allowed in rooms; use the common lounge.",
+    "Alcohol, smoking, and illegal substances are strictly prohibited.",
+    "Report maintenance issues to the warden office promptly."
+  ],
+  "fee_due_date": "Monthly fees due by the 5th of each month"
+}

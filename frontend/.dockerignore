@@ -1,0 +1,9 @@
+# Frontend Docker ignore
+node_modules/
+dist/
+.build/
+.vite/
+.cache/
+*.log
+.env*
+.git

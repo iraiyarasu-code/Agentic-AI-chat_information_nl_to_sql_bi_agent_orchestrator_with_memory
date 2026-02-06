@@ -1,0 +1,86 @@
+Database schema summary (compact). Use exact table and column names shown.
+Do NOT invent columns. Only use these tables and columns.
+----
+Table: Block_M
+  - ID (VARCHAR(3), primary key)
+  - Name (VARCHAR(50))
+  - Category (VARCHAR(1))
+
+Table: Room_M
+  - ID (VARCHAR(10), primary key)
+  - BlockID (VARCHAR(3), FK to Block_M)
+  - FloorID (VARCHAR(2))
+  - Display_Name (VARCHAR(50))
+  - RoomType (VARCHAR(5), FK to RoomType_M)
+  - SeatCount (INTEGER)
+  - IsLocked (VARCHAR(1))
+
+Table: Seat_Details_M
+  - SeatID (VARCHAR(9), primary key)
+  - RoomID (VARCHAR(10), FK to Room_M)
+  - Alloted_StudentID (VARCHAR(20))
+  - Status (VARCHAR(20)) -- 'Vacant','Occupied','Blocked'
+  - IsBlocked (VARCHAR(1))
+
+Table: Student_Details
+  - StudentUniqueEnrolmentID (VARCHAR(20), primary key)
+  - Name (VARCHAR(100))
+  - Gender (VARCHAR(10))
+  - InstitutionID (VARCHAR(10))
+  - Categorywise (VARCHAR(20))
+
+Table: RoomType_M
+  - ID (VARCHAR(5), primary key)
+  - Name (VARCHAR(200))
+  - IsActive (VARCHAR(1))
+  - ACApplicable (VARCHAR(1))
+  - IsAttachedWashroom (VARCHAR(1))
+  - IsCommonWashroom (VARCHAR(1))
+
+Table: Seat_Txn_tracker
+  - ID (INTEGER, primary key)
+  - SeatID (VARCHAR(9))
+  - BlockID (VARCHAR(3))
+  - RoomID (VARCHAR(7))
+  - Action (VARCHAR(20))
+  - ActionDate (DATETIME)
+  - Academicyear (VARCHAR(20))
+  - StudentID (VARCHAR(20))
+
+Table: Inmate_Ledger
+  - AcademicYear (INTEGER)
+  - StudentID (VARCHAR(20))
+  - Status (VARCHAR(20))
+  - OccupancyDate (DATETIME)
+  - VacancyDate (DATETIME)
+  - BlockID (VARCHAR(3))
+  - RoomID (VARCHAR(10))
+  - SeatID (VARCHAR(9))
+
+Table: Fee_Comp_M
+  - LocationID (INTEGER)
+  - AcademicYear (INTEGER)
+  - BlockID (VARCHAR(3))
+  - RoomTypeID (VARCHAR(10))
+  - HostelFacilities (MONEY)
+  - MessAdvance (MONEY)
+  - HostelDeposit (MONEY)
+
+Table: DemandDtls
+  - StudentID (VARCHAR(20))
+  - BlockCode (VARCHAR(10))
+  - RoomNo (VARCHAR(10))
+  - RoomType (VARCHAR(10))
+  - HFFeeInRs (MONEY)
+  - MessFee (MONEY)
+
+Table: Location_M
+  - ID (VARCHAR(1), primary key)
+  - Name (VARCHAR(50))
+
+=== RULES FOR BI AGENT ===
+1) ONLY produce parameterized SELECT SQL queries. No INSERT/UPDATE/DELETE/ALTER/DROP.
+2) Use only the tables and columns listed above.
+3) If the user asks to modify data, respond: 'This requires the Management Agent. I can only generate SELECT queries.'
+4) If ambiguous, ask for exactly one clarifying parameter.
+5) Always return the SQL wrapped in ```sql ... ``` when responding with SQL.

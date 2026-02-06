@@ -1,0 +1,55 @@
+{
+  "hostel_types": [
+    {
+      "type": "Single",
+      "description": "Private single-occupancy room suitable for focused study and personal space.",
+      "features": [
+        "Study desk and chair",
+        "Wardrobe",
+        "High-speed Wi-Fi",
+        "24x7 security",
+        "Housekeeping twice a week"
+      ],
+      "variants": [
+        { "label": "AC Attached Bathroom", "ac": true, "bathroom": "attached" },
+        { "label": "AC Common Bathroom", "ac": true, "bathroom": "common" },
+        { "label": "Non-AC Attached Bathroom", "ac": false, "bathroom": "attached" },
+        { "label": "Non-AC Common Bathroom", "ac": false, "bathroom": "common" }
+      ]
+    },
+    {
+      "type": "Double",
+      "description": "Twin-sharing room balanced for affordability and comfort.",
+      "features": [
+        "Two study desks",
+        "Shared wardrobe space",
+        "Wi-Fi",
+        "Common lounge access",
+        "Housekeeping twice a week"
+      ],
+      "variants": [
+        { "label": "AC Attached Bathroom", "ac": true, "bathroom": "attached" },
+        { "label": "AC Common Bathroom", "ac": true, "bathroom": "common" },
+        { "label": "Non-AC Attached Bathroom", "ac": false, "bathroom": "attached" },
+        { "label": "Non-AC Common Bathroom", "ac": false, "bathroom": "common" }
+      ]
+    },
+    {
+      "type": "Triple",
+      "description": "Three-bed occupancy designed for budget-conscious students and group living.",
+      "features": [
+        "Three study desks",
+        "Shared storage",
+        "Wi-Fi",
+        "Access to recreational room",
+        "Weekly linen change"
+      ],
+      "variants": [
+        { "label": "AC Attached Bathroom", "ac": true, "bathroom": "attached" },
+        { "label": "AC Common Bathroom", "ac": true, "bathroom": "common" },
+        { "label": "Non-AC Attached Bathroom", "ac": false, "bathroom": "attached" },
+        { "label": "Non-AC Common Bathroom", "ac": false, "bathroom": "common" }
+      ]
+    }
+  ]
+}

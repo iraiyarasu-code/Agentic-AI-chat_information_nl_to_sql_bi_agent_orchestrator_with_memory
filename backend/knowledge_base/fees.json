@@ -1,0 +1,30 @@
+{
+  "hostel_fees": {
+    "single": {
+      "ac_attached": 8500,
+      "ac_common": 8000,
+      "nonac_attached": 7000,
+      "nonac_common": 6500
+    },
+    "double": {
+      "ac_attached": 6500,
+      "ac_common": 6000,
+      "nonac_attached": 5200,
+      "nonac_common": 4800
+    },
+    "triple": {
+      "ac_attached": 5200,
+      "ac_common": 4800,
+      "nonac_attached": 4500,
+      "nonac_common": 4200
+    }
+  },
+  "mess_fees": 3200,
+  "security_deposit": 10000,
+  "notes": [
+    "Fees listed are monthly and exclusive of electricity for AC rooms (metered usage).",
+    "Security deposit is refundable upon checkout after room inspection.",
+    "Mess fees are collected monthly in advance by the 5th of each month.",
+    "Late payment incurs a fine of Rs. 100 per week beyond the due date."
+  ]
+}

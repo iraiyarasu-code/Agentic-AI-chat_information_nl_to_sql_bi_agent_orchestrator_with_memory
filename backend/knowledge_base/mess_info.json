@@ -1,0 +1,51 @@
+{
+  "mess_timings": {
+    "breakfast": "07:30 - 09:00",
+    "lunch": "12:30 - 14:00",
+    "dinner": "19:30 - 21:00"
+  },
+  "weekly_menu_sample": {
+    "Monday": {
+      "breakfast": "Idli, Sambar, Chutney",
+      "lunch": "Dal, Rice, Mixed Veg, Curd",
+      "dinner": "Chapati, Paneer Curry, Rice"
+    },
+    "Tuesday": {
+      "breakfast": "Poha, Banana",
+      "lunch": "Chole, Rice, Salad",
+      "dinner": "Veg Biryani, Raita"
+    },
+    "Wednesday": {
+      "breakfast": "Upma, Tea",
+      "lunch": "Rajma, Rice, Aloo Fry",
+      "dinner": "Chapati, Egg Curry (veg option available)"
+    },
+    "Thursday": {
+      "breakfast": "Masala Dosa",
+      "lunch": "Sambar Rice, Poriyal",
+      "dinner": "Fried Rice, Manchurian"
+    },
+    "Friday": {
+      "breakfast": "Paratha, Curd",
+      "lunch": "Chicken Curry (veg option), Rice, Salad",
+      "dinner": "Chapati, Mixed Veg Curry"
+    },
+    "Saturday": {
+      "breakfast": "Pongal, Vada",
+      "lunch": "Curd Rice, Pickle",
+      "dinner": "Veg Pulao, Raita"
+    },
+    "Sunday": {
+      "breakfast": "Bread Omelette (veg option), Jam",
+      "lunch": "Biriyani (veg/non-veg options)",
+      "dinner": "Chapati, Dal Tadka"
+    }
+  },
+  "mess_rules": [
+    "Maintain cleanliness; return used plates to counters.",
+    "Food wastage should be avoided; take only what you can consume.",
+    "Outside food is allowed only in designated areas.",
+    "Special dietary requirements can be requested with the mess manager 24 hours in advance.",
+    "Mess timings are strict; late entry may not be served."
+  ]
+}

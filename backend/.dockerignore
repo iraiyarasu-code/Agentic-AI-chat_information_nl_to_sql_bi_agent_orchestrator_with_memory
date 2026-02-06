@@ -1,0 +1,22 @@
+# Backend Docker ignore
+.git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.o
+*.a
+.env
+.venv
+venv/
+build/
+dist/
+.cache/
+.mypy_cache/
+.pytest_cache/
+tests/
+notebooks/
+# Exclude KB and pretext from build context (mounted at runtime)
+knowledge_base/
+schema_pretext.txt
